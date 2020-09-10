@@ -1,0 +1,1 @@
+* [Updates about Oracle SPARC and Solaris](https://blogs.oracle.com/oracle-systems/more-news-about-oracle-solaris-and-sparc-infrastructure)
