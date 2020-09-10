@@ -1,0 +1,1 @@
+[Announcing Oracle Solaris 11.4 SRU24](https://blogs.oracle.com/solaris/announcing-oracle-solaris-114-sru24)
