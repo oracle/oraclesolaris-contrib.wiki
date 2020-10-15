@@ -1,1 +1,2 @@
 * [Announcing Oracle Solaris 11.4 SRU24](https://blogs.oracle.com/solaris/announcing-oracle-solaris-114-sru24)
+* [Database Load Generation and Software in Silicon](https://blogs.oracle.com/solaris/database-load-generation-and-software-in-silicon)
